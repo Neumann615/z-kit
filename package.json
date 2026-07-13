@@ -1,0 +1,66 @@
+{
+  "name": "z-kit",
+  "version": "0.0.8",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./data": {
+      "import": "./dist/data/index.js",
+      "require": "./dist/data/index.js",
+      "types": "./dist/data/index.d.ts"
+    },
+    "./env": {
+      "import": "./dist/env/index.js",
+      "require": "./dist/env/index.js",
+      "types": "./dist/env/index.d.ts"
+    },
+    "./time": {
+      "import": "./dist/time/index.js",
+      "require": "./dist/time/index.js",
+      "types": "./dist/time/index.d.ts"
+    },
+    "./file": {
+      "import": "./dist/file/index.js",
+      "require": "./dist/file/index.js",
+      "types": "./dist/file/index.d.ts"
+    },
+    "./parse": {
+      "import": "./dist/parse/index.js",
+      "require": "./dist/parse/index.js",
+      "types": "./dist/parse/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "vite build && tsc --project tsconfig.build.json",
+    "build:code": "vite build",
+    "build:type": "tsc --project tsconfig.build.json",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "vue": "^3.5.34"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.3",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "@vitest/coverage-v8": "^2.0.0",
+    "@vue/tsconfig": "^0.9.1",
+    "jsdom": "^29.1.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12",
+    "vitepress": "^1.5.0",
+    "vitest": "^2.0.0",
+    "vue-tsc": "^3.2.8"
+  }
+}
